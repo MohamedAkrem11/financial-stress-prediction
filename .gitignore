@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.venv/
+*.csv
+StarterNotebook.ipynb
+.ipynb_checkpoints/
+catboost_info/
+# Project-specific exclusions
+*.csv
+StarterNotebook.ipynb
+catboost_info/
